@@ -1,6 +1,6 @@
 'use client';
 import { motion } from 'framer-motion';
-import { CodeBracketIcon, HeartIcon, SparklesIcon, AcademicCapIcon, BriefcaseIcon } from '@heroicons/react/24/outline';
+import { CodeBracketIcon, HeartIcon, SparklesIcon, BriefcaseIcon } from '@heroicons/react/24/outline';
 import SocialLinks from '@/components/ui/SocialLinks';
 import Image from 'next/image';
 import HasanImage from '@/public/images/client1.webp';

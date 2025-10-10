@@ -2,11 +2,8 @@
 import Image from 'next/image';
 import { motion } from 'framer-motion';
 import { GlobeAltIcon, EnvelopeIcon, CodeBracketSquareIcon } from "@heroicons/react/24/outline";
-import Navbar from '@/components/ui/Navbar';
 import SocialLinks from '@/components/ui/SocialLinks';
-import Project from './projects/page';
 import ScrollProgress from '@/components/ui/ScrollProgress';
-import LoadingSpinner from '@/components/ui/LoadingSpinner';
 import { useEffect, useState } from 'react';
 import ContactForm from './contact/page';
 import AboutPage from './about/page';
