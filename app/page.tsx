@@ -14,7 +14,6 @@ import ProjectsSection from './projects/page';
 
 export default function Home() {
    const [isLoading, setIsLoading] = useState(true);
-  const [isDark, setIsDark] = useState(true); // Dark mode by default
 
   useEffect(() => {
     const timer = setTimeout(() => setIsLoading(false), 2000);
@@ -22,11 +21,6 @@ export default function Home() {
     document.documentElement.classList.add('dark');
     return () => clearTimeout(timer);
   }, []);
-
-  const toggleTheme = () => {
-    setIsDark(!isDark);
-    document.documentElement.classList.toggle('dark');
-  };
 
   return (
     <>
