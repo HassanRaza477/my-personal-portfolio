@@ -204,6 +204,24 @@ export default function ProjectsSection() {
 
 const projects: Project[] = [
   {
+    title: "Physical AI & Humanoid Robotics book",
+    description: "This project is currently in the development stage, and I still need to add a RAG chatbot, a login/signup system using Better Auth, and a language converter to this book.",
+    image: "/images/book.jpg",
+    link: "https://hassanraza477.github.io/Phisical-ai-book/docs/intro",
+    tech: ["Docusaurus", "Speckit","TypeScript", "gemini-cli", "claude-cli", "MongoDB", "Tailwind CSS", "React"],
+    category: "fullstack",
+    featured: true
+  },
+  {
+    title: "Traveling & Booking Website",
+    description: "Full stack travel booking platform with modern UI secure payments and admin dashboard. Features destination management user authentication and booking processing.",
+    image: "/images/travel.jpg",
+    link: "https://github.com/HassanRaza477/voyage.git",
+    tech: ["Next.js", "TypeScript", "Node.js", "Sanity", "Tailwind CSS"],
+    category: "fullstack",
+    featured: true
+  },
+  {
     title: "organic product website",
     description: "This Website is live on search engine.Full stack ecommerce solution with modern UI secure payments and admin dashboard. Features product management user authentication and order processing.",
     image: "/images/ytal.jpg",
